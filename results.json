@@ -1,0 +1,641 @@
+{
+  "game_1": {
+    "executed": [
+      {
+        "tactic": "skewer",
+        "move_number": 13
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 24
+      },
+      {
+        "tactic": "pin",
+        "move_number": 36
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 41
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 43
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 45
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 47
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 51
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 53
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 55
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 58
+      }
+    ],
+    "missed": [],
+    "allowed": [
+      {
+        "tactic": "skewer",
+        "move_number": 42
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 44
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 46
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 48
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 50
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 52
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 54
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 56
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 58
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 77
+      }
+    ]
+  },
+  "game_2": {
+    "executed": [
+      {
+        "tactic": "pin",
+        "move_number": 10
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 12
+      },
+      {
+        "tactic": "pin",
+        "move_number": 15
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 31
+      },
+      {
+        "tactic": "pin",
+        "move_number": 34
+      },
+      {
+        "tactic": "pin",
+        "move_number": 36
+      },
+      {
+        "tactic": "pin",
+        "move_number": 38
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 47
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 53
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 55
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 57
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 59
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 61
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 63
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 65
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 67
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 70
+      },
+      {
+        "tactic": "pin",
+        "move_number": 75
+      },
+      {
+        "tactic": "pin",
+        "move_number": 77
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 77
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 79
+      }
+    ],
+    "missed": [
+      {
+        "tactic": "pin",
+        "move_number": 40
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 75
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 81
+      }
+    ],
+    "allowed": [
+      {
+        "tactic": "pin",
+        "move_number": 11
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 11
+      },
+      {
+        "tactic": "pin",
+        "move_number": 12
+      },
+      {
+        "tactic": "pin",
+        "move_number": 13
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 13
+      },
+      {
+        "tactic": "pin",
+        "move_number": 14
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 30
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 32
+      },
+      {
+        "tactic": "pin",
+        "move_number": 35
+      },
+      {
+        "tactic": "pin",
+        "move_number": 37
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 52
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 54
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 56
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 58
+      },
+      {
+        "tactic": "pin",
+        "move_number": 59
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 60
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 62
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 64
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 66
+      },
+      {
+        "tactic": "pin",
+        "move_number": 76
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 78
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 80
+      }
+    ]
+  },
+  "game_3": {
+    "executed": [
+      {
+        "tactic": "skewer",
+        "move_number": 35
+      },
+      {
+        "tactic": "pin",
+        "move_number": 36
+      },
+      {
+        "tactic": "pin",
+        "move_number": 40
+      },
+      {
+        "tactic": "pin",
+        "move_number": 44
+      },
+      {
+        "tactic": "pin",
+        "move_number": 46
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 49
+      },
+      {
+        "tactic": "pin",
+        "move_number": 50
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 51
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 68
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 72
+      }
+    ],
+    "missed": [
+      {
+        "tactic": "pin",
+        "move_number": 28
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 31
+      },
+      {
+        "tactic": "pin",
+        "move_number": 38
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 40
+      },
+      {
+        "tactic": "pin",
+        "move_number": 42
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 44
+      },
+      {
+        "tactic": "pin",
+        "move_number": 48
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 70
+      }
+    ],
+    "allowed": [
+      {
+        "tactic": "pin",
+        "move_number": 35
+      },
+      {
+        "tactic": "pin",
+        "move_number": 45
+      },
+      {
+        "tactic": "pin",
+        "move_number": 47
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 50
+      },
+      {
+        "tactic": "pin",
+        "move_number": 51
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 52
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 69
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 73
+      }
+    ]
+  },
+  "game_4": {
+    "executed": [
+      {
+        "tactic": "pin",
+        "move_number": 8
+      },
+      {
+        "tactic": "pin",
+        "move_number": 10
+      },
+      {
+        "tactic": "pin",
+        "move_number": 12
+      },
+      {
+        "tactic": "pin",
+        "move_number": 31
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 32
+      },
+      {
+        "tactic": "pin",
+        "move_number": 35
+      },
+      {
+        "tactic": "pin",
+        "move_number": 37
+      },
+      {
+        "tactic": "pin",
+        "move_number": 41
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 41
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 43
+      },
+      {
+        "tactic": "pin",
+        "move_number": 46
+      },
+      {
+        "tactic": "pin",
+        "move_number": 48
+      },
+      {
+        "tactic": "pin",
+        "move_number": 50
+      }
+    ],
+    "missed": [
+      {
+        "tactic": "pin",
+        "move_number": 55
+      }
+    ],
+    "allowed": [
+      {
+        "tactic": "pin",
+        "move_number": 7
+      },
+      {
+        "tactic": "pin",
+        "move_number": 9
+      },
+      {
+        "tactic": "pin",
+        "move_number": 11
+      },
+      {
+        "tactic": "pin",
+        "move_number": 12
+      },
+      {
+        "tactic": "pin",
+        "move_number": 13
+      },
+      {
+        "tactic": "pin",
+        "move_number": 14
+      },
+      {
+        "tactic": "pin",
+        "move_number": 15
+      },
+      {
+        "tactic": "pin",
+        "move_number": 16
+      },
+      {
+        "tactic": "pin",
+        "move_number": 17
+      },
+      {
+        "tactic": "pin",
+        "move_number": 18
+      },
+      {
+        "tactic": "pin",
+        "move_number": 19
+      },
+      {
+        "tactic": "pin",
+        "move_number": 20
+      },
+      {
+        "tactic": "pin",
+        "move_number": 21
+      },
+      {
+        "tactic": "pin",
+        "move_number": 22
+      },
+      {
+        "tactic": "pin",
+        "move_number": 23
+      },
+      {
+        "tactic": "pin",
+        "move_number": 24
+      },
+      {
+        "tactic": "pin",
+        "move_number": 25
+      },
+      {
+        "tactic": "pin",
+        "move_number": 26
+      },
+      {
+        "tactic": "pin",
+        "move_number": 27
+      },
+      {
+        "tactic": "pin",
+        "move_number": 28
+      },
+      {
+        "tactic": "pin",
+        "move_number": 30
+      },
+      {
+        "tactic": "pin",
+        "move_number": 31
+      },
+      {
+        "tactic": "pin",
+        "move_number": 32
+      },
+      {
+        "tactic": "pin",
+        "move_number": 34
+      },
+      {
+        "tactic": "pin",
+        "move_number": 36
+      },
+      {
+        "tactic": "pin",
+        "move_number": 37
+      },
+      {
+        "tactic": "pin",
+        "move_number": 38
+      },
+      {
+        "tactic": "pin",
+        "move_number": 39
+      },
+      {
+        "tactic": "pin",
+        "move_number": 40
+      },
+      {
+        "tactic": "pin",
+        "move_number": 41
+      },
+      {
+        "tactic": "pin",
+        "move_number": 42
+      },
+      {
+        "tactic": "pin",
+        "move_number": 43
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 44
+      },
+      {
+        "tactic": "pin",
+        "move_number": 45
+      },
+      {
+        "tactic": "pin",
+        "move_number": 47
+      },
+      {
+        "tactic": "pin",
+        "move_number": 49
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 58
+      }
+    ]
+  },
+  "game_5": {
+    "executed": [
+      {
+        "tactic": "pin",
+        "move_number": 39
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 57
+      }
+    ],
+    "missed": [
+      {
+        "tactic": "pin",
+        "move_number": 41
+      }
+    ],
+    "allowed": [
+      {
+        "tactic": "pin",
+        "move_number": 40
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 77
+      },
+      {
+        "tactic": "skewer",
+        "move_number": 85
+      }
+    ]
+  }
+}

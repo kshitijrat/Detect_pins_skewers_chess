@@ -1,0 +1,1 @@
+python detect_pins_skewers.py --pgn games.pgn --stockfish "C:/Users/hp/Downloads/stockfish-windows-x86-64-avx2/stockfish/stockfish-windows-x86-64-avx2.exe" --max_games 5 --engine_time 0.05
